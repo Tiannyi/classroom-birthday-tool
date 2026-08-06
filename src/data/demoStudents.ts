@@ -1,0 +1,28 @@
+import type { DemoStudent } from '../types/index.js';
+
+export const DEMO_STUDENTS: DemoStudent[] = [
+  { firstName: 'Emma', lastName: 'Wang', displayName: 'Emma Wang', month: 7, day: 26, year: 2014, interests: '恐龙, 画画', strengths: '数学进步很大', favoriteColor: '紫色', greetingLang: 'both' },
+  { firstName: 'Leo', lastName: 'Chen', displayName: 'Leo Chen', month: 7, day: 27, year: 2015, interests: '足球, 乐高', strengths: '乐于帮助同学', favoriteColor: '蓝色', greetingLang: 'zh' },
+  { firstName: 'Mia', lastName: 'Li', displayName: 'Mia Li', month: 7, day: 29, year: 2014, interests: '跳舞, 唱歌', strengths: '舞蹈比赛第一名', favoriteColor: '粉色', greetingLang: 'en' },
+  { firstName: 'Noah', lastName: 'Zhang', displayName: 'Noah Zhang', month: 8, day: 2, year: 2015, interests: '恐龙, 科学实验', strengths: '科学课代表', favoriteColor: '绿色', greetingLang: 'zh' },
+  { firstName: 'Emily', lastName: 'Pan', displayName: 'Emily Pan', month: 12, day: 1, year: 2014, interests: '阅读, 动物', strengths: '作文写得很好', favoriteColor: '黄色', greetingLang: 'both' },
+  { firstName: 'Daniel', lastName: 'Kong', displayName: 'Daniel Kong', month: 12, day: 25, interests: '乐高, 恐龙', strengths: '创意十足', favoriteColor: '紫色', greetingLang: 'en' },
+  { firstName: 'Olivia', lastName: 'Liu', displayName: 'Olivia Liu', month: 1, day: 5, year: 2014, interests: '阅读, 写作', strengths: '语文课代表', favoriteColor: '橙色', greetingLang: 'both' },
+  { firstName: 'Ethan', lastName: 'Wu', displayName: 'Ethan Wu', month: 1, day: 18, year: 2015, interests: '篮球, 电子游戏', strengths: '体育委员', favoriteColor: '红色', greetingLang: 'en' },
+  { firstName: 'Ava', lastName: 'Huang', displayName: 'Ava Huang', month: 2, day: 2, year: 2014, interests: '画画, 手工', strengths: '美术课代表', favoriteColor: '黄色', greetingLang: 'zh' },
+  { firstName: 'James', lastName: 'Zhou', displayName: 'James Zhou', month: 2, day: 22, year: 2015, interests: '游泳, 数学', strengths: '数学竞赛获奖', favoriteColor: '蓝色', greetingLang: 'both' },
+  { firstName: 'Sophia', lastName: 'Xu', displayName: 'Sophia Xu', month: 3, day: 10, year: 2014, interests: '钢琴, 舞蹈', strengths: '多才多艺', favoriteColor: '紫色', greetingLang: 'en' },
+  { firstName: 'Benjamin', lastName: 'Sun', displayName: 'Benjamin Sun', month: 3, day: 25, year: 2015, interests: '乐高, 编程', strengths: '逻辑思维强', favoriteColor: '绿色', greetingLang: 'zh' },
+  { firstName: 'Isabella', lastName: 'Yang', displayName: 'Isabella Yang', month: 4, day: 7, year: 2014, interests: '画画, 动物', strengths: '爱护小动物', favoriteColor: '粉色', greetingLang: 'both' },
+  { firstName: 'Lucas', lastName: 'He', displayName: 'Lucas He', month: 4, day: 30, year: 2015, interests: '足球, 跑步', strengths: '运动会冠军', favoriteColor: '橙色', greetingLang: 'en' },
+  { firstName: 'Charlotte', lastName: 'Lin', displayName: 'Charlotte Lin', month: 5, day: 14, year: 2014, interests: '唱歌, 跳舞', strengths: '文艺委员', favoriteColor: '红色', greetingLang: 'zh' },
+  { firstName: 'Henry', lastName: 'Guo', displayName: 'Henry Guo', month: 5, day: 29, year: 2015, interests: '恐龙, 科学', strengths: '科学小达人', favoriteColor: '蓝色', greetingLang: 'both' },
+  { firstName: 'Amelia', lastName: 'Zheng', displayName: 'Amelia Zheng', month: 6, day: 3, year: 2014, interests: '阅读, 写作', strengths: '故事大王', favoriteColor: '黄色', greetingLang: 'en' },
+  { firstName: 'Jack', lastName: 'Peng', displayName: 'Jack Peng', month: 6, day: 19, year: 2015, interests: '游泳, 乐高', strengths: '动手能力强', favoriteColor: '绿色', greetingLang: 'zh' },
+  { firstName: 'Harper', lastName: 'Tan', displayName: 'Harper Tan', month: 8, day: 8, year: 2014, interests: '画画, 手工', strengths: '创意手工', favoriteColor: '紫色', greetingLang: 'both' },
+  { firstName: 'Owen', lastName: 'Jiang', displayName: 'Owen Jiang', month: 9, day: 24, year: 2015, interests: '足球, 数学', strengths: '数学课代表', favoriteColor: '橙色', greetingLang: 'en' },
+  { firstName: 'Evelyn', lastName: 'Cai', displayName: 'Evelyn Cai', month: 10, day: 12, year: 2014, interests: '钢琴, 唱歌', strengths: '音乐天赋', favoriteColor: '粉色', greetingLang: 'zh' },
+  { firstName: 'Aiden', lastName: 'Luo', displayName: 'Aiden Luo', month: 10, day: 31, year: 2015, interests: '科学实验, 乐高', strengths: '发明小能手', favoriteColor: '蓝色', greetingLang: 'both' },
+  { firstName: 'Abigail', lastName: 'Ye', displayName: 'Abigail Ye', month: 11, day: 5, year: 2014, interests: '跳舞, 画画', strengths: '舞蹈队主力', favoriteColor: '绿色', greetingLang: 'en' },
+  { firstName: 'Sebastian', lastName: 'Ding', displayName: 'Sebastian Ding', month: 11, day: 20, year: 2015, interests: '篮球, 编程', strengths: '编程小天才', favoriteColor: '红色', greetingLang: 'zh' },
+];
